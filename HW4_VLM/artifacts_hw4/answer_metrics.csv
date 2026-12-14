@@ -1,0 +1,10 @@
+model,question_type,count,exact_match,relaxed_accuracy
+original,all,160,0.0,0.0625
+original,0,80,0.0,0.0125
+original,1,80,0.0,0.1125
+connector,all,160,0.10625,0.19375
+connector,0,80,0.15,0.2
+connector,1,80,0.0625,0.1875
+lora,all,160,0.13125,0.24375
+lora,0,80,0.1625,0.2
+lora,1,80,0.1,0.2875

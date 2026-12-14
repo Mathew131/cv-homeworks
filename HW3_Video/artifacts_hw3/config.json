@@ -1,0 +1,18 @@
+{
+  "seed": 17,
+  "head_steps": 150,
+  "gru_steps": 150,
+  "videomae_steps": 100,
+  "head_lrs": [
+    0.01,
+    0.1
+  ],
+  "gru_lrs": [
+    0.001,
+    0.003
+  ],
+  "videomae_lr": 1e-05,
+  "videomae_head_lr": 0.001,
+  "videomae_batch_size": 4,
+  "selection": "maximum validation macro recall; earliest checkpoint on ties"
+}

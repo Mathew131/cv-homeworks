@@ -1,0 +1,14 @@
+{
+  "seed": 17,
+  "steps": 60,
+  "lr_candidates": [
+    0.0001,
+    0.0003
+  ],
+  "validation_every": 15,
+  "size": {
+    "shortest_edge": 384,
+    "longest_edge": 640
+  },
+  "selection": "maximum validation AP50; earliest checkpoint on ties"
+}

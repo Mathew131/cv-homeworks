@@ -1,0 +1,14 @@
+{
+  "connector": {
+    "lr": 0.0003,
+    "step": 40,
+    "val_loss": 1.2499100170995074,
+    "trainable_parameters": 7077888
+  },
+  "lora": {
+    "lr": 0.0003,
+    "step": 40,
+    "val_loss": 1.2513742540938355,
+    "trainable_parameters": 7538688
+  }
+}

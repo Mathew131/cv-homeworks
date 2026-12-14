@@ -1,0 +1,11 @@
+model,condition,relaxed_accuracy,same_answer_fraction
+connector,original,0.19375,1.0
+connector,low_resolution,0.0875,0.10625
+connector,central_crop,0.125,0.0875
+connector,gray,0.03125,0.0
+connector,replacement,0.0625,0.04375
+lora,original,0.24375,1.0
+lora,low_resolution,0.10625,0.125
+lora,central_crop,0.13125,0.1
+lora,gray,0.05,0.0625
+lora,replacement,0.08125,0.0375

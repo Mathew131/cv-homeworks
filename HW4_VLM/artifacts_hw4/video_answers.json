@@ -1,0 +1,58 @@
+{
+  "single": [
+    "3: BaseballPitch",
+    "7: BaseballPitch",
+    "3: BaseballPitch",
+    "7: BalanceBeam",
+    "7:",
+    "3: BabyCrawling",
+    "7: BalanceBeam",
+    "3: BaseballPitch",
+    "3: BabyCrawling",
+    "5",
+    "3: Basketball",
+    "3: BaseballPitch"
+  ],
+  "four": [
+    "3",
+    "7: Archery",
+    "4: BalanceBeam",
+    "7: BaseballPitch",
+    "7:",
+    "7: ApplyLipstick",
+    "7: BalanceBeam",
+    "7: BaseballPitch",
+    "3: BabyCrawling",
+    "5",
+    "4: Archery",
+    "4: balanceBeam"
+  ],
+  "reverse": [
+    "7:",
+    "7: Archery",
+    "7: BalanceBeam",
+    "7:2",
+    "7:",
+    "7: BabyCrawling",
+    "7: BalanceBeam",
+    "4: baseballpitch",
+    "7: BalanceBeam",
+    "53",
+    "4: Archery",
+    "4: balanceBeam"
+  ],
+  "repeat": [
+    "7:2",
+    "7: Archery",
+    "4: BalanceBeam",
+    "7: BaseballPitch",
+    "7",
+    "7: BalanceBeam",
+    "7: BalanceBeam",
+    "4: baseballpitch",
+    "7: BabyCrawling",
+    "5",
+    "4: Archery",
+    "7: BaseballPitch"
+  ]
+}

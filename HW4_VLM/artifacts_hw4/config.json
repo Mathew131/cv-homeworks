@@ -1,0 +1,16 @@
+{
+  "seed": 17,
+  "updates_per_trial": 40,
+  "learning_rates": [
+    0.0001,
+    0.0003
+  ],
+  "gradient_accumulation": 2,
+  "microbatch": 1,
+  "max_new_tokens": 32,
+  "rank": 8,
+  "alpha": 16,
+  "max_image_edge": 512,
+  "selection": "lowest mean validation answer-token cross entropy; earliest checkpoint on ties",
+  "generation_batch_size": 4
+}

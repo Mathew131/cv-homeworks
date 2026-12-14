@@ -1,0 +1,12 @@
+{
+  "seed": 17,
+  "batch_size": 32,
+  "head_steps": 150,
+  "continuation_steps": 60,
+  "head_lrs": [
+    0.01,
+    0.1
+  ],
+  "encoder_lr": 1e-05,
+  "selection": "maximum validation macro recall; earliest checkpoint on ties"
+}

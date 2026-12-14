@@ -1,0 +1,5 @@
+condition,accuracy,invalid_answers
+single,0.0,11
+four,0.0,10
+reverse,0.0,12
+repeat,0.0,10

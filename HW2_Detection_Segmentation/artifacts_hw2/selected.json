@@ -1,0 +1,14 @@
+{
+  "heads": {
+    "lr": 0.0003,
+    "step": 60,
+    "val_AP50": 0.987485118800043,
+    "trainable_parameters": 156256
+  },
+  "decoder": {
+    "lr": 0.0001,
+    "step": 45,
+    "val_AP50": 0.9826770110258012,
+    "trainable_parameters": 9654880
+  }
+}

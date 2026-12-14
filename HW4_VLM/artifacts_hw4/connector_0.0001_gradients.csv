@@ -1,0 +1,2 @@
+parameter,gradient_norm
+model.connector.modality_projection.proj.weight,30.45762062072754
